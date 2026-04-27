@@ -13,5 +13,5 @@ status: future
 - Workshop: User interaction in Spline
 
 ## Due
-[Reading 4](@readings/reading4)<br>
+~~[Reading 4](@readings/reading4)~~<br>
 [Project 2 Proposal](@assignments/project-report2)
