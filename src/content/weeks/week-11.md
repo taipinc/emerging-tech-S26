@@ -8,7 +8,7 @@ status: past
 
 ## Content
 
-- Lecture: Remote Sensing and Remote Control
+- Presentation: [Virtual Photographic Spaces](@presentations/virtual-spaces)
 - Stating [Project 2: Virtual Photographic Spaces](@projects/project2)
 
 ## Due

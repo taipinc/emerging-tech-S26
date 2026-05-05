@@ -3,13 +3,13 @@ order: 15
 week: 13
 date: 5/4
 theme: "Virtual Spaces: Design"
-status: future
+status: past
 ---
 
 ## Content
 
 - Students' presentation on Project 2 plans
-- Lecture: Exploring and Documenting Virtual Worlds
+- Presentation: [Virtual Photographic Spaces](@presentations/virtual-spaces) cont.
 - Workshop: User interaction in Spline
 
 ## Due
